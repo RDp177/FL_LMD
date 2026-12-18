@@ -205,10 +205,3 @@ Everything is written under `FEDDF_OUTPUT_DIR`:
 
 A run never overwrites a finished run with a different configuration, because each variant
 has its own tag.
-
-## Hardware and runtime
-
-- On the HPC GPU node, 100 training rounds took about 26–30 hours.
-- All 11 client models and the global student stay in one process for the whole run.
-- The consensus over the 880 proxy images is accumulated incrementally, which needs about
-  3.4 GiB of RAM at its peak, on top of the models.
