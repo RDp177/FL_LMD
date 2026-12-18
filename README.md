@@ -16,10 +16,6 @@ server trains one persistent **global student** from the clients' consensus.
 Experiments use the public CAS Landslide Dataset: 11 subdatasets act as clients, and 5 further
 subdatasets are held out for zero-shot transfer and supervised domain adaptation.
 
-> **Naming note.** Experiment tags, environment variables and some class names keep the internal
-> prefix `feddf` (for example `feddf_000_nodef`, `FEDDF_OUTPUT_DIR`, `FedDFClient`). Some log
-> messages and figure titles also use older internal names. All of them refer to FL-LMD.
-
 ## Repository contents
 
 | File | Purpose |
